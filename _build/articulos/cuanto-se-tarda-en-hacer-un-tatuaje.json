@@ -3,8 +3,8 @@
   "titulo": "Cuánto se tarda en hacer un tatuaje: tiempos por tamaño (5, 10, 15 y 20 cm)",
   "tituloCorto": "Cuánto se tarda en hacer un tatuaje",
   "migaCorta": "Duración de la sesión",
-  "titleTag": "Cuánto se tarda en hacer un tatuaje: de 30 min a 4 h según tamaño",
-  "descripcion": "Un tatuaje pequeño tarda 30-60 min; uno de 15 cm, 2-4 horas; uno de 20 cm, 3-5 horas o dos sesiones. Tabla de tiempos por tamaño y cuánto dura una sesión.",
+  "titleTag": "Cuánto se tarda en hacer un tatuaje: tiempos por tamaño",
+  "descripcion": "Casi un tercio de la cita no es aguja. Tabla de tiempos por tamaño, qué alarga una sesión, cuándo se divide en dos y cuánto lleva ir en grupo.",
   "ogDescripcion": "Tabla de tiempos por tamaño: de 30 minutos para uno pequeño a varias sesiones para piezas grandes.",
   "eyebrow": "Antes de tatuarte",
   "lead": "Respuesta rápida: un tatuaje pequeño de línea fina se hace en <strong>30 a 60 minutos</strong>, uno de 10 cm en <strong>1 a 2 horas</strong>, uno de 15 cm en <strong>2 a 4 horas</strong> y uno de 20 cm en <strong>3 a 5 horas</strong>, a veces en dos sesiones.",
@@ -118,5 +118,5 @@
     "duele-tatuarse-mapa-dolor",
     "reservar-cita-tatuaje-madrid"
   ],
-  "actualizado": "2026-09-28"
+  "actualizado": "2026-11-05"
 }
