@@ -622,7 +622,7 @@ ${FOOTER}
 // regenerar no las borre. Lo único que sale de los datos es el lastmod.
 const PAGINAS_FIJAS = [
   { ruta: '/', fecha: '2026-08-08', freq: 'weekly', pri: '1.0', com: 'Página de Inicio' },
-  { ruta: '/portfolio-tatuajes-linea-fina-madrid', fecha: '2026-08-08', freq: 'monthly', pri: '0.9', com: 'Portfolio' },
+  { ruta: '/portfolio-tatuajes-linea-fina-madrid', fecha: '2026-11-05', freq: 'monthly', pri: '0.9', com: 'Portfolio' },
   { ruta: '/tatuajes-para-bodas-y-eventos-madrid', fecha: '2026-10-01', freq: 'monthly', pri: '0.9', com: 'Tatuajes para Bodas y Eventos' },
   { ruta: '/cursos-tatuaje-linea-fina-madrid', fecha: '2026-10-01', freq: 'monthly', pri: '0.9', com: 'Cursos de Tatuaje Línea Fina' },
   { ruta: '/preguntas-frecuentes-tatuaje-linea-fina', fecha: '2026-08-08', freq: 'monthly', pri: '0.7', com: 'Preguntas Frecuentes' },
