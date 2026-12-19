@@ -422,6 +422,16 @@
     display:block; margin-top:26px; font-family:var(--sans); font-style:normal;
     font-size:13px; letter-spacing:.1em; text-transform:uppercase; color:var(--wine); font-weight:700;
   }
+  /* El nombre de la firma de la cita enlaza a la pagina de Lidia. Sin esto
+     el enlace hereda el color del cite y no se distingue en nada del texto
+     que lo rodea: nadie ve que se puede pulsar. Una raya fina lo marca sin
+     levantar la voz, y al pasar por encima se cierra del todo. */
+  blockquote cite a{
+    color:inherit; border-bottom:1px solid rgba(122,91,23,0.38);
+    padding-bottom:2px; transition:border-color .3s ease;
+  }
+  blockquote cite a:hover, blockquote cite a:focus-visible{border-color:var(--wine);}
+
   .tags{display:flex; flex-wrap:wrap; gap:10px; margin:28px 0 34px;}
   .tag{
     border:1px solid var(--line); padding:9px 18px; border-radius:100px;
