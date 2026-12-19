@@ -229,6 +229,12 @@ function jsonLd(a) {
   "headline": ${json(a.titulo)},
   "description": ${json(a.descripcion)},
   "inLanguage": "es-ES",
+  "image": {
+    "@type": "ImageObject",
+    "url": "${DOMINIO}/og-image.jpg",
+    "width": 1200,
+    "height": 630
+  },
   "author": {
     "@type": "Person",
     "@id": "${DOMINIO}/${PAGINA_AUTORA}#lidia",
