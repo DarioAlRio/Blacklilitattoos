@@ -3,8 +3,8 @@
   "titulo": "Mapa del dolor de los tatuajes: qué zonas duelen más (tabla del 1 al 10)",
   "tituloCorto": "Mapa del dolor: zonas que más duelen",
   "migaCorta": "Mapa de dolor",
-  "titleTag": "Mapa del dolor de tatuajes: zonas que más duelen (tabla 1-10)",
-  "descripcion": "Mapa del dolor del tatuaje con tabla por zonas del 1 al 10: costillas, pie, muñeca, antebrazo... Qué duele más en mujer y hombre y cómo aguantar mejor.",
+  "titleTag": "¿Duele tatuarse? Mapa del dolor por zonas (del 1 al 10)",
+  "descripcion": "Costillas, pie y manos son las zonas que más duelen; antebrazo y muslo, de las que menos. Mira la tabla del 1 al 10 y elige dónde tatuarte sin dudas.",
   "ogDescripcion": "Tabla del dolor por zonas del 1 al 10, diferencias entre mujer y hombre y cómo aguantar mejor la sesión.",
   "eyebrow": "Antes de tatuarte",
   "lead": "Respuesta corta: sí duele, pero menos de lo que imaginas, y depende sobre todo de la zona. Abajo tienes el mapa del dolor completo, zona por zona y puntuado del 1 al 10.",
@@ -22,7 +22,7 @@
     "El factor decisivo es la <strong>zona</strong>, no el estilo ni el tamaño del dibujo.",
     "Lo que más cansa no es la intensidad: es la duración. Comer y dormir bien cambia tu tolerancia."
   ],
-  "intro": "        <p>La descripción que más se repite entre quienes salen de su primera sesión es esta: <em>\"como un arañazo continuo\"</em> o <em>\"como la sensación de calor de un rasguño\"</em>. Molesto, sí. Insoportable, casi nunca.</p>\n\n        <p>Y una aclaración que evita muchas dudas: <strong>la línea fina no duele más que otros estilos</strong>. Usa agujas con menos puntas y no requiere pasadas repetidas de relleno. Lo que determina el dolor es dónde te lo haces.</p>",
+  "intro": "        <p>La descripción que más se repite entre quienes salen de su primera sesión es esta: <em>\"como un arañazo continuo\"</em> o <em>\"como la sensación de calor de un rasguño\"</em>. Molesto, sí. Insoportable, casi nunca.</p>\n\n        <p>Y una aclaración que evita muchas dudas: <strong>la línea fina no duele más que otros estilos</strong>. Usa agujas con menos puntas y no requiere pasadas repetidas de relleno. Lo que determina el dolor es dónde te lo haces.</p>\n\n        <p>Si ya sabes la zona y buscas estudio en el sur de Madrid, mira qué tener en cuenta para <a href=\"tatuajes-en-vallecas-donde-tatuarse\">tatuarte en Vallecas</a>.</p>",
   "secciones": [
     {
       "id": "tabla",
@@ -130,5 +130,5 @@
     "cuanto-se-tarda-en-hacer-un-tatuaje",
     "tatuajes-discretos-para-el-trabajo"
   ],
-  "actualizado": "2026-09-28"
+  "actualizado": "2026-12-24"
 }

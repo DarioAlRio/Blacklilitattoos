@@ -3,8 +3,8 @@
   "titulo": "Cuánto se tarda en hacer un tatuaje: tiempos por tamaño (5, 10, 15 y 20 cm)",
   "tituloCorto": "Cuánto se tarda en hacer un tatuaje",
   "migaCorta": "Duración de la sesión",
-  "titleTag": "Cuánto se tarda en hacer un tatuaje: tiempos por tamaño",
-  "descripcion": "Casi un tercio de la cita no es aguja. Tabla de tiempos por tamaño, qué alarga una sesión, cuándo se divide en dos y cuánto lleva ir en grupo.",
+  "titleTag": "Cuánto se tarda en hacer un tatuaje: de 30 min a 5 horas",
+  "descripcion": "Uno pequeño, 30-60 min; de 10 cm, 1-2 horas; de 15 cm, 2-4; de 20 cm, 3-5. Consulta la tabla de tiempos, qué alarga la cita y reserva sin prisas.",
   "ogDescripcion": "Tabla de tiempos por tamaño: de 30 minutos para uno pequeño a varias sesiones para piezas grandes.",
   "eyebrow": "Antes de tatuarte",
   "lead": "Respuesta rápida: un tatuaje pequeño de línea fina se hace en <strong>30 a 60 minutos</strong>, uno de 10 cm en <strong>1 a 2 horas</strong>, uno de 15 cm en <strong>2 a 4 horas</strong> y uno de 20 cm en <strong>3 a 5 horas</strong>, a veces en dos sesiones.",
@@ -22,7 +22,7 @@
     "Alrededor de <strong>un tercio del tiempo</strong> no es tatuar: es preparar y ajustar.",
     "A partir de 4 o 5 horas seguidas, la piel deja de responder bien."
   ],
-  "intro": "        <p>Calcular mal la duración es lo que hace que la gente llegue con prisa, se ponga nerviosa a mitad de sesión o tenga que irse antes de terminar. Merece la pena reservar la tarde entera aunque la pieza sea pequeña.</p>\n\n        <p>Estos son los tiempos reales.</p>",
+  "intro": "        <p>Calcular mal la duración es lo que hace que la gente llegue con prisa, se ponga nerviosa a mitad de sesión o tenga que irse antes de terminar. Merece la pena reservar la tarde entera aunque la pieza sea pequeña.</p>\n\n        <p>Estos son los tiempos reales.</p>\n\n        <p>La zona también cuenta: antes de planear una sesión larga, revisa el <a href=\"duele-tatuarse-mapa-dolor\">mapa del dolor por zonas</a>.</p>",
   "secciones": [
     {
       "id": "tabla",
@@ -118,5 +118,5 @@
     "duele-tatuarse-mapa-dolor",
     "reservar-cita-tatuaje-madrid"
   ],
-  "actualizado": "2026-11-05"
+  "actualizado": "2026-12-24"
 }
